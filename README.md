@@ -1,25 +1,25 @@
 <h1 align="center">
-  Olá, eu sou Miguel 👋
+  Hi, I'm Miguel 👋
 </h1>
 <p align="center">
-  <strong>Desenvolvedor Backend</strong> · Mestrando em Ciência da Computação · Fortaleza, CE 🌵
+  <strong>Software Engineer</strong> · Backend Developer · M.Sc. Student in Computer Science · Fortaleza, CE 🌵
 </p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00BFFF&center=true&vCenter=true&width=500&lines=Backend+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Software+Engineer;Backend+Developer;Data+%26+Cloud+Enthusiast" alt="Typing SVG" />
 </p>
 
 
-## 🎓 Sobre mim
+## 🎓 About Me
 
-Sou **bacharel em Ciência da Computação pela Universidade Federal do Ceará (UFC)** e atualmente curso o **mestrado em Ciência da Computação** na mesma instituição. Tenho experiência profissional como desenvolvedor backend, com passagem pelo **mercado financeiro**, onde trabalhei em ambientes de alta exigência técnica e performance.
+I hold a **B.Sc. in Computer Science from the Federal University of Ceará (UFC)** and I'm currently pursuing a **Master's degree in Computer Science** at the same institution. I have professional experience as a backend developer, including a background in the **financial sector**, where I worked in high-stakes environments demanding technical rigor and performance.
 
-Minha paixão está em construir sistemas robustos, escaláveis e bem arquitetados — desde a modelagem de domínios até a escolha consciente de padrões e tecnologias.
+I'm passionate about building robust, scalable, and well-architected systems — from domain modeling to the conscious choice of patterns and technologies. More recently, I've also been expanding into **Data Science and Data Engineering**, combining my backend and distributed systems background with data pipelines and analytics.
 
 
-## 🚀 Tecnologias & Linguagens
+## 🚀 Languages & Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,java,go,python,ts" height="60" alt="Linguagens de Programação" />
+  <img src="https://skillicons.dev/icons?i=cs,java,go,python,ts" height="60" alt="Programming Languages" />
 </p>
 
 <p align="center">
@@ -31,24 +31,39 @@ Minha paixão está em construir sistemas robustos, escaláveis e bem arquitetad
 </p>
 
 
-## ☁️ Cloud & Plataformas
+## ☁️ Cloud & Platforms
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=azure,aws" height="60" alt="Cloud Platforms" />
+  <img src="https://skillicons.dev/icons?i=azure,aws,docker" height="60" alt="Cloud Platforms" />
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
   <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 </p>
 
 
-## 🧠 Conhecimentos & Competências
+## 📊 Data Science & Data Engineering
 
-- 🏗️ **Arquitetura de Software** — design de sistemas distribuídos, microsserviços e monolitos modulares  
-- 🔁 **Design Patterns** — sólido entendimento dos padrões GoF e suas aplicações práticas  
-- 📐 **Padrões de Projeto** — princípios SOLID, Clean Architecture, DDD  
-- 💼 **Mercado Financeiro** — experiência em sistemas críticos com requisitos de confiabilidade e desempenho  
-- ☁️ **Microsoft Azure & AWS** — serviços de nuvem, deploys e integração  
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,postgres" height="60" alt="Data Stack" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
+
+
+## 🧠 Skills & Expertise
+
+- 🏗️ **Software Architecture** — designing distributed systems, microservices, and modular monoliths
+- 🔁 **Design Patterns** — solid understanding of GoF patterns and their practical applications
+- 📐 **Engineering Principles** — SOLID, Clean Architecture, DDD
+- 💼 **Financial Industry Experience** — critical systems with strict reliability and performance requirements
+- ☁️ **Microsoft Azure & AWS** — cloud services, deployments, and integrations
+- 📈 **Data Engineering & Analysis** — data pipelines, ETL, and exploratory data analysis
 
 
 ## 📊 GitHub Stats
@@ -57,21 +72,18 @@ Minha paixão está em construir sistemas robustos, escaláveis e bem arquitetad
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MiguelFariasDev&theme=tokyonight" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MiguelFariasDev&theme=tokyonight" />
 </p>
-<p align="center">
-</p>
 
-## 📫 Contato
+## 📫 Contact
 
 <p align="center">
   <a href="mailto:miguelfariasb8@outlook.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/seu-linkedin/](https://www.linkedin.com/in/miguel-farias-6628b01bb/">
+  <a href="https://www.linkedin.com/in/miguel-farias-6628b01bb/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=miguel&color=00BFFF&style=flat-square&label=Visitas+ao+perfil" />
+  <img src="https://komarev.com/ghpvc/?username=miguel&color=00BFFF&style=flat-square&label=Profile+Views" />
 </p>
